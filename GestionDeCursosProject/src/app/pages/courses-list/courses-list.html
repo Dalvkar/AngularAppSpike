@@ -1,0 +1,10 @@
+<div class="courses-container">
+  <h1>Listado de Cursos</h1>
+  <div class="courses-grid">
+    <app-course-card
+      *ngFor="let course of courses"
+      [course]="course"
+      (viewCourse)="onViewCourse($event)">
+    </app-course-card>
+  </div>
+</div>
