@@ -1,0 +1,23 @@
+<div class="course-detail-container" *ngIf="course">
+  <button class="back-btn" routerLink="/courses">← Volver</button>
+  
+  <div class="course-detail">
+    <h1>{{ course.title }}</h1>
+    <p class="description">{{ course.description }}</p>
+    
+    <div class="course-info">
+      <div class="info-item">
+        <strong>Profesor:</strong>
+        <p>{{ course.teacher }}</p>
+      </div>
+      <div class="info-item">
+        <strong>Duración:</strong>
+        <p>{{ course.duration }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="!course" class="not-found">
+  <p>Curso no encontrado</p>
+</div>
